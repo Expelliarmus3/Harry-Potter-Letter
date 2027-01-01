@@ -14,7 +14,7 @@ export function Crest({ color = '#7a5a24', className }) {
   return (
     <img
       className={className}
-      src="/assets/hogwarts-logo.png?v=202701011710"
+      src={`${import.meta.env.BASE_URL}assets/hogwarts-logo.png`}
       alt="Hogwarts crest"
       draggable="false"
     />

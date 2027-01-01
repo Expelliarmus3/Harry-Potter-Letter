@@ -10,7 +10,7 @@ function Sheet() {
   return (
     <article className="sheet reference-sheet">
       <img
-        src="/assets/Gemini_Generated_Image_a272e48c9bab0618.png?v=202701011707"
+        src={`${import.meta.env.BASE_URL}assets/Gemini_Generated_Image_a272e48c9bab0618.png`}
         alt="Hogwarts acceptance letter"
         draggable="false"
       />

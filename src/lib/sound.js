@@ -1,7 +1,7 @@
 // WebAudio supplies the short scene effects; the music control uses the
 // uploaded Hedwig's Theme recording.
 let ctx, master, noiseBuf, on = false;
-const music = new Audio(encodeURI('/assets/vidssave.com Hedwig\'s Theme 128KBPS.mp3'));
+const music = new Audio(encodeURI(`${import.meta.env.BASE_URL}assets/vidssave.com Hedwig's Theme 128KBPS.mp3`));
 music.loop = true;
 music.preload = 'auto';
 

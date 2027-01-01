@@ -33,7 +33,7 @@ const Envelope = forwardRef(function Envelope({ name, paper, onOpen, onFlip, fli
           <div className="env-sheet paper" style={{ height: `${(88 * sheet.h) / 3 / sheet.w}em` }}>
             <img
               className="envelope-reference-sheet"
-              src="/assets/Gemini_Generated_Image_a272e48c9bab0618.png?v=202701011707"
+              src={`${import.meta.env.BASE_URL}assets/Gemini_Generated_Image_a272e48c9bab0618.png`}
               alt=""
               draggable="false"
             />
